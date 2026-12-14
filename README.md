@@ -64,6 +64,8 @@ The application accepts the following parameters:
 7) Exercise-Induced Angina
 8) Oldpeak
 9) ST Slope
+10) Age
+11) RestingECG
 
 ## 📂 Project Structure
 
@@ -89,6 +91,22 @@ Heart_diseases_prediction/
 - `columns.pkl` – Expected input feature columns.
 - `requirements.txt` – Required Python libraries.
 - `.gitignore` – Files excluded from Git tracking.
+
+### 📊 Model Performance Comparison
+
+The project evaluates five Machine Learning classification algorithms to compare their performance in predicting heart disease.
+
+| No.|	| Machine Learning Algorithm |	| Accuracy |	| F1-Score |
+| 1 |   |	Logistic Regression      |	| 86.96% |	    | 0.8857 |
+| 2	|   | KNN |                         | 85.33% |      | 0.8608 |
+| 3	|   | Naive bayes |                 | 85.33% |      | 0.8683 |
+| 4	|   | Decision tree |               | 80.43% |      | 0.8286 |	
+| 5 |   | SVM |                         | 84.78% |      | 0.8679 |
+
+
+Evaluation Metrics
+- Accuracy: Measures the percentage of correctly classified predictions.
+- F1-Score: Harmonic mean of precision and recall, balancing both metrics.
 
 ## ⚙️ Installation and Setup
 
@@ -156,6 +174,17 @@ Prediction
     v
 Low Risk / High Risk
 ```
+
+## 📸 Application Screenshots
+
+### 1. Application Interface
+
+![Heart Disease Prediction Interface](screenshots/heart_disease_app.png)
+
+### 2. Prediction Result
+
+![Heart Disease Prediction Result](screenshots/prediction.png)
+
 
 ## 💡 Key Features
 
