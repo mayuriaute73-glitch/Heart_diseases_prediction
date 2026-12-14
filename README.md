@@ -96,12 +96,11 @@ Heart_diseases_prediction/
 
 The project evaluates five Machine Learning classification algorithms to compare their performance in predicting heart disease.
 
-| No.|	| Machine Learning Algorithm |	| Accuracy |	| F1-Score |
-| 1 |   |	Logistic Regression      |	| 86.96% |	    | 0.8857 |
-| 2	|   | KNN |                         | 85.33% |      | 0.8608 |
-| 3	|   | Naive bayes |                 | 85.33% |      | 0.8683 |
-| 4	|   | Decision tree |               | 80.43% |      | 0.8286 |	
-| 5 |   | SVM |                         | 84.78% |      | 0.8679 |
+1. 	Logistic Regression    Accuracy=86.96% 	    F1 score=0.8857 
+2.  KNN                    Accuracy=85.33%      F1 score=0.8608 
+3.	Naive bayes            Accuracy=85.33%      F1 score=0.8683
+4.  Decision tree          Accuracy=80.43%      F1 score=0.8286
+5.  SVM                    accuracy=84.78%      F1 score=0.8679 
 
 
 Evaluation Metrics
@@ -179,7 +178,7 @@ Low Risk / High Risk
 
 ### 1. Application Interface
 
-![Heart Disease Prediction Interface](screenshots/heart_disease_app.png)
+![Heart Disease Prediction Interface](screenshots/Heart_diseases_app.png)
 
 ### 2. Prediction Result
 
